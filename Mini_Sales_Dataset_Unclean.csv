@@ -1,0 +1,52 @@
+Order_ID,Product,Category,Quantity,Price,Sales,City
+ORD001,Storage Box,Home,4.0,300,1200.0,Nashik
+ORD002,Desk Lamp,Electronics,2.0,850,1700.0,Kolhapur
+ORD003,Backpack,Accessories,5.0,650,3250.0, pune 
+ORD004,Marker Set,Stationery,3.0,90,270.0,Kolhapur
+ORD005,Coffee Mug,Home,1.0,150,150.0,Mumbai
+ORD006,Desk Lamp,electronics,4.0,850,3400.0,Nagpur
+ORD007,Pen Pack,Stationery,2.0,30,60.0,Pune
+ORD008,Headphones,Electronics,5.0,1200,6000.0,Nagpur
+ORD009,  Headphones ,Home,3.0,150,450.0,Pune
+ORD010,Water Bottle,Accessories,1.0,180,180.0,Nashik
+ORD011,Notebook,Stationery,4.0,50,200.0,Kolhapur
+ORD012,Headphones,Electronics,,1200,2400.0,Nashik
+ORD013,USB Cable,Electronics,5.0,220,1100.0,Kolhapur
+ORD014,Backpack,Accessories,3.0,650,1950.0,Mumbai
+ORD015,Notebook,Stationery,1.0,"₹1,200",,Nagpur
+ORD016,Storage Box,Home,4.0,300,1200.0,Mumbai
+ORD017,Desk Lamp,Electronics,2.0,850,1700.0,Nagpur
+ORD018,Backpack,Accessories,5.0,650,3250.0,Pune
+ORD019,Marker Set,Stationery,3.0,90,270.0,
+ORD020,Coffee Mug,Home,1.0,150,150.0,Pune
+ORD021,Desk Lamp,Electronics,4.0,850,3400.0,Nashik
+ORD022,Pen Pack,Stationery,2.0,30,60.0,Kolhapur
+ORD023,Headphones,Home ,5.0,1200,6000.0,Mumbai
+ORD024,Coffee Mug,Home,3.0,150,450.0,Kolhapur
+ORD025,Water Bottle,Accessories,1.0,180,180.0,Mumbai
+ORD026,Notebook,Stationery,4.0,50,200.0,Nagpur
+ORD027,Headphones,Electronics,2.0,1200,2400.0,Pune
+ORD028,USB Cable,Electronics,two,220,1100.0,Nagpur
+ORD029,Backpack,Accessories,3.0,650,1950.0,Pune
+ORD030,Notebook,Stationery,1.0,50,50.0,Nashik
+ORD031,Storage Box,Home,4.0,300,1200.0,Kolhapur
+ORD032,Desk Lamp,Electronics,2.0,₹ 850,1700.0,Nashik
+ORD033,Backpack,Accessories,5.0,650,3250.0,Kolhapur
+ORD034,Marker Set,Stationery,3.0,90,270.0,Mumbai
+ORD035,Coffee Mug,Home,1.0,150,150.0,Nagpur
+ORD036,Desk Lamp,Electronics,4.0,850,3400.0,Mumbai
+ORD037,,Stationery,2.0,30,60.0,Nagpur
+ORD038,Headphones,Electronics,5.0,1200,6000.0,Pune
+ORD039,Coffee Mug,Home,3.0,150,450.0,Nashik
+ORD040,Water Bottle,Accessories,1.0,180,180.0,Pune
+ORD041,Notebook,Stationery,4.0,50,200.0,MUMBAI
+ORD042,Headphones,Electronics,2.0,1200,2400.0,Kolhapur
+ORD043,USB Cable,Electronics,5.0,220,1100.0,Mumbai
+ORD044,Backpack,Accessories,3.0,650,1950.0,Kolhapur
+ORD045,Notebook,Stationery,1.0,50,"1,500",Mumbai
+ORD046,Storage Box,Home,4.0,300,1200.0,Nagpur
+ORD047,Desk Lamp,Electronics,2.0,850,1700.0,Pune
+ORD048,Backpack,Accessories,5.0,650,3250.0,Nagpur
+ORD049,Marker Set,Stationery,3.0,90,270.0,Pune
+ORD050,Coffee Mug,Home,1.0,150,150.0,Nashik
+ORD007,Pen Pack,Stationery,2.0,30,60.0,Pune
