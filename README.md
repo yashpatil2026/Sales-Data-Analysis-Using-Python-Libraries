@@ -168,7 +168,7 @@ It also demonstrates practical applications of Pandas, NumPy, Matplotlib, and Se
 
 👨‍💻 Author
 
-Your Name
+YASH PATIL
 
 GitHub: Your GitHub Profile
 LinkedIn: Your LinkedIn Profile
