@@ -25,8 +25,6 @@ Pandas	Data Cleaning and Data Manipulation
 Matplotlib	Data Visualization
 Seaborn	Statistical Data Visualization
 Google Colab / Jupyter Notebook	Development Environment
-📂 Project Structure
-text
 Mini-Sales-Analysis/
 │
 ├── Mini_Sales_Analysis.ipynb
@@ -37,6 +35,7 @@ Mini-Sales-Analysis/
 │
 └── images/
     └── sales_dashboard.png
+
 
 🧹 Data Cleaning & Preprocessing
 
